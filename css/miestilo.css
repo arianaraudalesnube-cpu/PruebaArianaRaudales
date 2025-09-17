@@ -1,0 +1,101 @@
+body {
+    background-color: beige;
+}
+
+#topbar a {
+    color: #3a3e3e;
+    text-decoration: none;
+}
+
+#hero {
+    background-image: url("../img/marmol3.jpg");
+    background-size: cover;
+    background-position: center;
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+.azulito {
+    color: #134266;
+}
+
+.titulo {
+    font-weight: bold;
+}
+
+.iconogrande {
+    font-size: 35px;
+    color: #3384C0;
+}
+
+#about-us {
+    padding-bottom: 50px;
+    padding-top: 50px;
+}
+
+.gris {
+    color: #9BA1AA;
+}
+
+.azulito2 {
+    color: #3384C0;
+}
+
+#logos {
+    background-image: url("../img/Captura\ de\ pantalla\ 2025-09-16\ 175727.png");
+    background-size: cover;
+    background-position: center;
+    height: 80px;
+}
+
+#calltoaction {
+    background-color: #2486CD;
+    padding-bottom: 40px;
+    padding-top: 70px;
+}
+
+.white {
+    color: white;
+}
+
+.grande {
+    font-size: 25px;
+}
+
+.paddingtp {
+    padding-top: 15px;
+}
+
+#contact {
+    padding-top: 60px;
+    padding-bottom: 60px;
+    text-align: center;
+}
+
+.social-icons a {
+    display: inline-block;
+    width: 35px;
+    height: 35px;
+    line-height: 35px;
+    text-align: center;
+    margin-left: 8px;
+    background-color: #0077cc;
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+footer {
+    background-color: #f5f9fc;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+    color: #333;
+}
+
+footer strong {
+    font-weight: bold;
+}
